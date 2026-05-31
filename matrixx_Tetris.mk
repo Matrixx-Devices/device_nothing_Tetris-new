@@ -41,7 +41,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 # matrixx
 MATRIXX_BUILD_TYPE := OFFICIAL
-WITH_GMS := true
+WITH_GMS := false
 TARGET_OPTIMIZED_DEXOPT := true
 TARGET_CUSTOM_UDFPS := true
 TARGET_BOOT_ANIMATION_RES := 1080
@@ -51,14 +51,14 @@ TARGET_SUPPORTED_REFRESH_RATES := 60,120
 MATRIXX_MAINTAINER := Anshuman X
 
 # Pixel Launcher
-TARGET_INCLUDE_PIXEL_LAUNCHER := true
-TARGET_DEFAULT_PIXEL_LAUNCHER := false
+#TARGET_INCLUDE_PIXEL_LAUNCHER := true
+#TARGET_DEFAULT_PIXEL_LAUNCHER := false
 
 # Google Dialer / Telephony
-WITH_GMS_COMMS_SUITE := true
+#WITH_GMS_COMMS_SUITE := true
 
 # Google AI Core
-WITH_GMS_AICORE := true
+#WITH_GMS_AICORE := true
 
 # SurfaceFlinger
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
